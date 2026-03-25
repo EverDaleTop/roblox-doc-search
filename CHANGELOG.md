@@ -1,1 +1,3 @@
-## [Initial Version] - 23-03-2026
+# Roblox Doc Search Changelog
+
+## [Initial Version] - {PR_MERGE_DATE}
